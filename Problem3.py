@@ -1,3 +1,2 @@
-name = "Harry is a  good"
-print(name.find("  "))
-print(name.find("goo"))
+l = [123, 234, 345, 456, 567, 678, 789, 890]
+print(sum(l))

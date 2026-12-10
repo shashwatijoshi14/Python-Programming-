@@ -1,4 +1,23 @@
-letter = '''Dear <|name|>,
-Your are selected!
-<|Date|>'''
-print(letter.replace("<|name|>","Harry").replace("<|Date|>","23-07-2026"))
+Marks = []
+
+f1 = int(input ("EnterMarks name:"))
+Marks.append (f1)
+
+f2 = int(input ("EnterMarks name:"))
+Marks.append (f2)
+
+f3 = int(input ("EnterMarks name:"))
+Marks.append (f3)
+
+f4 = int(input ("EnterMarks name:"))
+Marks.append (f4)
+
+f5 = int(input ("EnterMarks name:"))
+Marks.append (f5)
+
+f6 = int(input ("EnterMarks name:"))
+Marks.append (f6)
+
+Marks.sort()
+
+print (Marks)
