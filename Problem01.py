@@ -1,4 +1,10 @@
-n =  int(input ("Enter a number : "))
+class Programmer:
+    company = "Microsoft"
+    def __init__(self, name, salary, pin):
+        self.name = name
+        self.salary = salary
+        self.pin = pin
 
-for i in range (1, 11):
-    print (f"{n} X {i} = {n * i}")
+p = Programmer ("Harry", 1200000, 411027)
+print(p.name, p.salary, p.pin, p.company)
+
